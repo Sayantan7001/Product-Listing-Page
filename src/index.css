@@ -1,0 +1,133 @@
+/* =========================
+   Global Styles
+   ========================= */
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #f8f9fa);
+  color: #2c3e50;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+/* =========================
+   Heading
+   ========================= */
+h1 {
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #1e293b;
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #0077ff;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* =========================
+   Filters Section
+   ========================= */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 35px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  justify-content: center;
+}
+
+.filters select,
+.filters input[type="range"] {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 0.95rem;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.filters select:hover,
+.filters input[type="range"]:hover {
+  border-color: #0077ff;
+  background: #fff;
+}
+
+.filters span {
+  font-weight: 600;
+  color: #333;
+}
+
+/* =========================
+   Product Grid
+   ========================= */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* =========================
+   Product Card
+   ========================= */
+.product-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* Product Name */
+.product-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #0077ff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Product Details */
+.product-card p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+.product-card p:nth-child(2) {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.product-card p:nth-child(3) {
+  font-weight: 600;
+  color: #16a34a; /* Green for price */
+  font-size: 1rem;
+}
+
+.product-card p:nth-child(4) {
+  color: #f59e0b; /* Orange for rating */
+  font-weight: 600;
+  font-size: 0.95rem;
+}
